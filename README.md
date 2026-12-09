@@ -54,3 +54,12 @@ findtime = 10m
 bantime  = 1h
 backend  = auto
 ```
+## Step 5, Finish!
+We can restart and start service
+Paste you're terminal:
+```Bash
+sudo systemctl enbale fail2ban
+sudo systemctl restart fail2ban
+```
+Check status utilites
+```Bash
