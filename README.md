@@ -7,4 +7,4 @@ sudo apt update && sudo apt upgrade -y
 ```
 ---
 ## Number 2, Install Fail2ban
-''Version Ubuntu/Debian''
+`Version Ubuntu/Debian`
