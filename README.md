@@ -58,7 +58,6 @@ backend  = auto
 Need restart and start service
 Paste you're terminal:
 ```Bash
-sudo systemctl enbale fail2ban
 sudo systemctl restart fail2ban
 ```
 Check status utilites
