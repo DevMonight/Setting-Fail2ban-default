@@ -55,7 +55,7 @@ bantime  = 1h
 backend  = auto
 ```
 ## Step 5, Finish!
-We can restart and start service
+Need restart and start service
 Paste you're terminal:
 ```Bash
 sudo systemctl enbale fail2ban
