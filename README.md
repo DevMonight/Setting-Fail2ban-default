@@ -1,6 +1,6 @@
 # Setting fail2ban utilites from bruteforce
 ## Step 1, Update system
-Print in terminal:
+Write in terminal:
 ```bash
 sudo apt update && sudo apt upgrade -y
 ```
@@ -17,9 +17,9 @@ sudo systemctl enable --now fail2ban
 ```bash
 sudo apt install nano -y
 ```
-File save = ctrl+O, Exit file = 
+File save = ctrl+O, Exit file = ctrl+X
 ## Step 4, Create Configuration
-print in terminal (root):
+Write in terminal:
 ```bash
 cd /etc/fail2ban
 sudo nano jail.local
@@ -63,3 +63,5 @@ sudo systemctl restart fail2ban
 ```
 Check status utilites
 ```Bash
+sudo systemctl status fail2ban --no-pager
+```
