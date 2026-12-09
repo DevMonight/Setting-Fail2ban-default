@@ -23,3 +23,7 @@ print in terminal (root):
 ```bash
 cd /etc/fail2ban
 sudo nano jail.local
+```
+Paste down text to file jail.local
+```bash
+
