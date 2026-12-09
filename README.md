@@ -3,5 +3,6 @@
 Print in terminal:
 ```bash
 sudo apt update && sudo apt upgrade -y
+```
 ---
 ## Number
