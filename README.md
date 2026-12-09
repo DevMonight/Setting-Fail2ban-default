@@ -1,4 +1,4 @@
-# Default Setting that fail2ban
+# Setting fail2ban utilites from bruteforce
 ---
 ## Number 1, Update system
 Print in terminal:
