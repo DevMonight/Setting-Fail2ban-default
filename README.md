@@ -1,4 +1,4 @@
-# Setting fail2ban utilites from bruteforce
+# Setting fail2ban utilite, safety bruteforce
 ## Step 1, Update system
 Write in terminal:
 ```bash
