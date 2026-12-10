@@ -43,16 +43,6 @@ port = ssh
 maxretry = 3
 findtime = 1m
 bantime = 1d
-# Setting nginx service
-[nginx]
-enabled  = true
-port     = http,https
-filter   = nginx
-logpath  = /var/log/nginx/access.log
-maxretry = 5
-findtime = 10m
-bantime  = 1h
-backend  = auto
 ```
 ## Step 5, Finish!
 Need restart and start service
