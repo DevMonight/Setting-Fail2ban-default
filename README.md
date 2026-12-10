@@ -64,3 +64,7 @@ Check status utilites
 ```Bash
 sudo systemctl status fail2ban --no-pager
 ```
+Check status ssh service and banned addresses
+```Bash
+sudo fail2ban-client status sshd
+## Thank you.
