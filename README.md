@@ -1,4 +1,4 @@
-# Setting fail2ban utilite, safety bruteforce
+# Setting fail2ban utility, safety bruteforce
 ## Step 1, Update system
 Write in terminal:
 ```bash
@@ -27,10 +27,10 @@ sudo nano jail.local
 Paste down text to file jail.local
 ```bash
 [DEFAULT]
-# You're local ip. Fail2ban never ban this.
+# Your local ip. Fail2ban never ban this.
 ignoreip = 127.0.0.1/8 ::1 
 
-# Default setting ban (Can you castomize it for you)
+# Default setting ban (Can you customize it for you)
 bantime  = 7d
 findtime = 1m
 maxretry = 3
